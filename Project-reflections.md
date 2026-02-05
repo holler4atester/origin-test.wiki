@@ -2,14 +2,14 @@
 
 ## Locator strategy
 
-###Energy Plan selector
+### Energy Plan selector
 
 The quick demo drives an e2e test by selecting the 1st plan in the list matching to name like 'Origin Basic'
 - subject to matching to the wrong plan
 
 **Improvement:** extract unique element from the link like `[href$="${planId}.pdf"]` to determine what to click on
 
-###Address Search
+### Address Search
 Consider verifying the address code is correct for the search results 
 
 ### PDF parsing and improved pdf verification
